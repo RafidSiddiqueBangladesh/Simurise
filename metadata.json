@@ -1,0 +1,11 @@
+{
+  "name": "Remix SignTalk",
+  "description": "Bidirectional Bangla Sign Language (BdSL) interpreter studio powered by Google MediaPipe hand detection and a slow-motion 3D signing explainer model.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
